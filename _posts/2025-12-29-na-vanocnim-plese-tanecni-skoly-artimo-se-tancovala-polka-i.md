@@ -1,0 +1,9 @@
+---
+title: Na Vánočním plese taneční školy Artimo se tancovala polka i u baru
+date: '2025-12-29'
+author: Jesika Vrbovcová
+perex: Tradiční český tanec sklidil největší úspěch. Překvapením pro organizátory byl zaplněný parket na polku na plese taneční školy Artimo, tancovala se i u baru. Vánoční akce se konala již pošesté, letos 6. prosince ve Chvalské stodole v Horních Počernicích. Ta byla vyzdobena vánočními dekoracemi, které podtrhly romantickou atmosféru. Akcí provázel Martin Hejhal, zakladatel a lektor tanečních kurzů pro dospělé, pro které byla tato událost určena.
+---
+<p>Návštěvníci měli pět tanečních bloků na to, aby předvedli svoje schopnosti a užili si večer. Během nich se střídaly jak standardní tance - od úvodního waltzu přes náročný slowfox až po tango - tak i latinskoamerické, kde nechyběla chacha, rumba ani samba. „Když je plný parket na slowfox, tak je to pro nás vítězství,“ podotkl Hejhal.</p>
+<p>„Hlavně záleží na dobré kapele, s tou jsem velice spokojen,“ hodnotil účastník plesu Michal Pavlík. Kapela Brand New Band měla ve svém repertoáru klasiky jako Feeling Good či Sway, tak i filmovou hudbu – You're the One That I Want z filmu Pomáda či Waterloo od skupiny ABBA. „My se snažíme hrát vždycky hudbu pro společenské tance, aby se na to dobře tancovalo, a tyto páry to umí skvěle,“ uvedl Petr Holovský, kapelník tanečního orchestru.</p>
+<p>Jako ozvláštnění večera si organizátoři připravili vystoupení od profesionálních tanečníků školy. Diváci mohli vidět dětské závodníky a závodnice tančit chachu, rumbu či pasodoble. Profesionální vystoupení si střihl i Hejhal se svou partnerkou. Publiku předvedli American Smooth, alias kombinaci waltzu, rumby, tanga, slowfoxu a valčíku. „Je to jedna z nejkrásnějších akcí, které pořádáme,“ uvedl Hejhal. Večera se účastnilo celkem 55 párů.</p>

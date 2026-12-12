@@ -1,0 +1,45 @@
+weby:
+  - title: Svět médií
+    url: https://svetmedii.info/
+  - title: Tohle je segment (YouTube)
+    url: https://www.youtube.com/@tohlejesegment
+  - title: Jeden svět na školách
+    url: https://www.jsns.cz/
+  - title: Bezfaulu.net
+    url: https://bezfaulu.net/
+  - title: Syndikát novinářů
+    url: https://www.syndikat-novinaru.cz/
+  - title: Mediaguru
+    url: https://www.mediaguru.cz/
+  - title: "Psychoweb: Manipulace"
+    url: https://www.psychoweb.cz/psychologie/manipulace-v-komunikaci-zakazana-retorika-gloria-beck/
+  - title: "Psychologie.cz: Triky manipulátorů"
+    url: https://psychologie.cz/sedm-triku-novych-manipulatoru/
+  - title: "Deník N: O dezinformacích"
+    url: https://denikn.cz/1303200/v-demokratickem-verejnem-prostoru-musi-dezinformace-existovat-vzdy-rika-socialni-antropolozka/
+  - title: Idealab
+    url: https://idealab.cz/
+  - title: RVP pro základní školy
+    url: https://www.edu.cz/rvp-ramcove-vzdelavaci-programy/ramcovy-vzdelavacici-program-pro-zakladni-vzdelavani-rvp-zv/
+  - title: RVP pro gymnázia
+    url: https://www.edu.cz/rvp-ramcove-vzdelavaci-programy/ramcove-vzdelavaci-programy-pro-gymnazia-rvp-g/
+knihy:
+  - author: Václav Moravec
+    title: Proměny novinářské etiky
+    url: https://www.databazeknih.cz/knihy/promeny-novinarske-etiky-448354
+  - author: Jan Jirák
+    title: 10 let v českých médiích
+    url: https://www.syndikat-novinaru.cz/
+  - author: Irena Reifová
+    title: Slovník mediální komunikace
+    url: https://www.databazeknih.cz/knihy/slovnik-medialni-komunikace-101888
+  - author: Matyáš Baloun a kol.
+    title: Politika nejen pro mladé
+    url: https://knihy.heureka.cz/politika-nejen-pro-mlade-autoru-kolektiv/
+podcasty:
+  - author: Psychologie.cz
+    title: Dezinformace jako zbraň
+    url: https://psychologie.cz/audio/?category=&tag=&author=&audio=&search=dezinformace
+  - author: Vinohradská 12
+    title: Jak vláda bojuje s dezinfo scénou
+    url: https://www.mujrozhlas.cz/vinohradska-12

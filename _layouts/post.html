@@ -1,0 +1,43 @@
+---
+layout: default
+---
+<main class="main-container article-container">
+    <a href="{{ '/blog.html' | relative_url }}" class="back-link">← Zpět na blog</a>
+    <article class="card article-card static-card">
+        <header class="article-header">
+            <div class="meta-info">
+                <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%-d. %-m. %Y' }}</time>
+                <span class="modal-separator">|</span>
+                <span class="modal-author">{{ page.author | default: 'Redakce' }}</span>
+            </div>
+            <h1>{{ page.title }}</h1>
+        </header>
+        {%- if page.image %}
+        <img class="article-image" src="{{ page.image | relative_url }}" alt="">
+        {%- endif %}
+        {%- if page.perex %}
+        <p class="modal-perex">{{ page.perex }}</p>
+        {%- endif %}
+        <div class="article-body">
+            {{ content }}
+        </div>
+        <footer class="article-share">
+            <button type="button" class="btn btn-outline share-btn" data-title="{{ page.title | escape }}">🔗 Sdílet článek</button>
+        </footer>
+    </article>
+
+    {%- assign others = site.posts | where_exp: "p", "p.url != page.url" -%}
+    {%- if others.size > 0 %}
+    <section class="section-spacer">
+        <h2 class="section-title">Další články</h2>
+        <div class="mini-grid">
+            {%- for p in others limit: 3 %}
+            <a class="mini-card scroll-card" href="{{ p.url | relative_url }}">
+                <strong>{{ p.title }}</strong>
+                <span>{{ p.date | date: '%-d. %-m. %Y' }}</span>
+            </a>
+            {%- endfor %}
+        </div>
+    </section>
+    {%- endif %}
+</main>

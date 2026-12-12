@@ -1,0 +1,61 @@
+---
+layout: default
+title: O nás
+description: "Jsme tým mladých lidí, kteří se zapojili do projektu Fakescape a chtějí obohacovat společnost v oblasti mediálního vzdělávání."
+---
+<main class="main-container">
+    <section class="bento-grid">
+        <div class="card hero-card span-4 team-hero static-card">
+            <div class="team-hero-content">
+                <h1>O nás</h1>
+                <p class="lead-text">Ahoj, vítáme Tě na našich webových stránkách! Jsme skupina mladých lidí, kteří se v roce 2023/24 zapojili do projektu <strong>Fakescape</strong>.</p>
+                <p>Jsme tým {{ site.data.tym.size }} lidí plný nadšení, s vášní obohacovat společnost v oblasti mediálního vzdělávání. V dnešním světě plném informačního přetížení chceme nabídnout pomocnou ruku – proto vznikl tento slovníček a web.</p>
+            </div>
+            <div class="team-hero-image">
+                <img src="{{ '/assets/img/tym/tym-o-nas.webp' | relative_url }}" alt="Náš tým">
+            </div>
+        </div>
+    </section>
+
+    <section class="team-carousel-section">
+        <h2 class="section-title">Náš tým</h2>
+        <div class="team-carousel" id="teamCarousel">
+            <button class="carousel-arrow carousel-prev" aria-label="Předchozí"><span>‹</span></button>
+            <div class="carousel-viewport">
+                <div class="carousel-track" id="carouselTrack">
+                    {%- for c in site.data.tym %}
+                    <div class="carousel-slide">
+                        <div class="card team-card">
+                            <div class="team-img-wrapper">
+                                <img src="{{ c.photo | relative_url }}" alt="{{ c.name }}" loading="lazy" style="object-position: {{ c.photo_position | default: 'center 20%' }};">
+                            </div>
+                            <div class="team-info">
+                                <h3>{{ c.name }}</h3>
+                                <span class="role">{{ c.role }}</span>
+                                <p>{{ c.bio }}</p>
+                            </div>
+                        </div>
+                    </div>
+                    {%- endfor %}
+                </div>
+            </div>
+            <button class="carousel-arrow carousel-next" aria-label="Další"><span>›</span></button>
+        </div>
+        <div class="carousel-dots" id="carouselDots"></div>
+
+        <div class="team-mobile-grid">
+            {%- for c in site.data.tym %}
+            <div class="card team-card-mobile">
+                <div class="team-img-wrapper">
+                    <img src="{{ c.photo | relative_url }}" alt="{{ c.name }}" loading="lazy" style="object-position: {{ c.photo_position | default: 'center 20%' }};">
+                </div>
+                <div class="team-info">
+                    <h3>{{ c.name }}</h3>
+                    <span class="role">{{ c.role }}</span>
+                    <p>{{ c.bio }}</p>
+                </div>
+            </div>
+            {%- endfor %}
+        </div>
+    </section>
+</main>

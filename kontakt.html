@@ -1,0 +1,51 @@
+---
+layout: default
+title: Kontakt
+description: "Máte dotaz k naší práci, nápad nebo připomínku? Napište nám."
+---
+<main class="main-container">
+    <div class="card hero-card span-4 contact-hero static-card">
+        <div class="contact-hero-content">
+            <h1>Ozvěte se nám</h1>
+            <p>Máte dotazy k naší práci? Neváhejte a nechte nám vzkaz. Budeme rádi za vaše nápady, připomínky i pozdravy.</p>
+        </div>
+        <div class="contact-hero-image">
+            <img src="{{ '/assets/img/tym/tym-kontakt.webp' | relative_url }}" alt="Náš tým">
+        </div>
+    </div>
+
+    <section class="bento-grid section-spacer">
+        <div class="card contact-info-card span-2 scroll-card">
+            <h3>Kontaktní údaje</h3>
+            <a class="contact-item" href="mailto:{{ site.email }}">
+                <div class="icon-box" aria-hidden="true">✉️</div>
+                <div class="contact-text"><span class="label">E-mail</span><span class="value">{{ site.email }}</span></div>
+            </a>
+            <a class="contact-item" href="https://instagram.com/{{ site.instagram }}" target="_blank" rel="noopener">
+                <div class="icon-box" aria-hidden="true">📸</div>
+                <div class="contact-text"><span class="label">Instagram</span><span class="value">@{{ site.instagram }}</span></div>
+            </a>
+        </div>
+
+        <div class="card form-card span-2 scroll-card">
+            <h3>Napište nám</h3>
+            <form class="contact-form" id="contact-form" action="https://formspree.io/f/{{ site.formspree_id }}" method="POST" data-configured="{% if site.formspree_id != '' %}1{% else %}0{% endif %}" data-email="{{ site.email }}">
+                <div class="form-group">
+                    <label for="name">Jméno a příjmení</label>
+                    <input type="text" id="name" name="name" placeholder="Vaše jméno" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="vas@email.cz" required autocomplete="email">
+                </div>
+                <div class="form-group">
+                    <label for="message">Zpráva</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Co máte na srdci?" required></textarea>
+                </div>
+                <input type="text" name="_gotcha" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+                <button type="submit" class="btn btn-primary full-width">Odeslat zprávu</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+</main>

@@ -1,0 +1,29 @@
+<footer class="bento-footer">
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <h4>(Dez)informační slovnícheck</h4>
+            <p>© {{ site.time | date: '%Y' }}</p>
+        </div>
+        <div class="footer-links">
+            <a href="{{ '/kontakt.html' | relative_url }}">Kontakt</a>
+            <a href="https://instagram.com/{{ site.instagram }}" target="_blank" rel="noopener">Instagram</a>
+            <a href="{{ '/rozcestnik.html' | relative_url }}">Užitečné odkazy</a>
+        </div>
+        <div class="footer-contact">
+            <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        </div>
+    </div>
+</footer>
+
+<button id="theme-toggle" class="theme-toggle floating-btn" type="button" aria-label="Přepnout tmavý režim">🌙</button>
+
+<div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Hledání na webu" hidden>
+    <div class="search-box">
+        <div class="search-bar">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input type="search" id="site-search-input" placeholder="Hledat pojmy, články, materiály…" autocomplete="off">
+        </div>
+        <ul class="search-results" id="site-search-results"></ul>
+        <p class="search-hint">Esc pro zavření</p>
+    </div>
+</div>

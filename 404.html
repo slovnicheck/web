@@ -1,0 +1,17 @@
+---
+layout: default
+title: Stránka nenalezena
+permalink: /404.html
+sitemap: false
+---
+<main class="main-container">
+    <div class="card hero-card span-4 static-card notfound">
+        <span class="badge">Chyba 404</span>
+        <h1>Tahle stránka je <span class="text-primary">hoax</span></h1>
+        <p>Stránku, kterou hledáte, jsme nenašli. Možná se přesunula při migraci webu, nebo je v odkazu překlep.</p>
+        <div class="buttons">
+            <a href="{{ '/' | relative_url }}" class="btn btn-primary">Na úvod</a>
+            <button type="button" class="btn btn-outline" onclick="document.querySelector('.search-toggle').click()">Hledat na webu</button>
+        </div>
+    </div>
+</main>

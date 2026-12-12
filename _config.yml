@@ -1,0 +1,41 @@
+# ===== Základní nastavení webu =====
+title: "(Dez)informační slovnícheck"
+description: "Interaktivní slovníček pojmů z mediální gramotnosti, argumentační fauly, výukové materiály a hry pro pedagogy i studenty."
+url: "https://dezinformacnislovnicheck.cz"   # po přechodu změňte na https://slovnicheck.cz
+lang: cs_CZ
+logo: /assets/img/web/logo-512.png
+image: /assets/img/web/og-image.png
+
+email: dezinformacnislovnicek@gmail.com
+instagram: dezinfo_slovnicheck
+
+# Formulář: ID z Formspree (https://formspree.io), např. "xyzabcde". Prázdné = formulář nabídne e-mail.
+formspree_id: ""
+# Statistiky: název webu z GoatCounter (https://www.goatcounter.com), např. "slovnicheck". Prázdné = vypnuto.
+goatcounter: ""
+
+# ===== Technické =====
+timezone: Europe/Prague
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+collections:
+  materialy:
+    output: true
+    permalink: /materialy/:name/
+  hry:
+    output: true
+    permalink: /hry/:name/
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, permalink: "/blog/:title/" }
+  - scope: { path: "", type: materialy }
+    values: { layout: material, kind: Výukový materiál }
+  - scope: { path: "", type: hry }
+    values: { layout: material, kind: Hra }
+exclude:
+  - README.md
+  - Thumbs.db
+  - .pages.yml
+  - ZMENY.md

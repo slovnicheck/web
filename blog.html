@@ -1,0 +1,36 @@
+---
+layout: default
+title: Blog
+description: "Aktuality, rozbory dezinformací a novinky ze světa mediální gramotnosti."
+---
+<main class="main-container">
+    <section class="bento-grid">
+        <div class="card text-card span-4 static-card">
+            <h1>Blog</h1>
+            <p>Aktuality, rozbory dezinformací a novinky ze světa mediální gramotnosti.</p>
+        </div>
+    </section>
+
+    <section class="blog-controls section-spacer-sm">
+        <input type="search" id="blogSearch" class="blog-search-input" placeholder="🔍 Hledat v článcích, autorech…" aria-label="Hledat v článcích">
+        <button type="button" id="blogSortBtn" class="blog-sort-btn">⬇️ Nejnovější</button>
+    </section>
+
+    <div id="blog-grid" class="bento-grid">
+        {%- for p in site.posts %}
+        <a class="card blog-item scroll-card span-2" href="{{ p.url | relative_url }}"
+           data-date="{{ p.date | date: '%s' }}"
+           data-search="{{ p.title | append: ' ' | append: p.author | append: ' ' | append: p.perex | append: ' ' | append: p.content | strip_html | downcase | escape }}">
+            {%- if p.image %}
+            <img src="{{ p.image | relative_url }}" alt="" class="blog-image" loading="lazy">
+            {%- else %}
+            <div class="blog-image blog-image-placeholder" aria-hidden="true">📄</div>
+            {%- endif %}
+            <span class="date">{{ p.date | date: '%-d. %-m. %Y' }} · {{ p.author | default: 'Redakce' }}</span>
+            <h3>{{ p.title }}</h3>
+            <p>{{ p.perex }}</p>
+        </a>
+        {%- endfor %}
+    </div>
+    <p class="empty-state" id="blogEmpty" hidden>Nic jsme nenašli 😔</p>
+</main>

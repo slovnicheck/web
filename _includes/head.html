@@ -1,0 +1,13 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#b166ba">
+{%- if page.perex and page.description == nil %}{% assign page_desc = page.perex | strip_html | truncate: 160 %}{% endif %}
+{% seo %}
+{%- if page_desc %}<meta name="description" content="{{ page_desc | escape }}">{% endif %}
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/web/favicon-32.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/img/web/apple-touch-icon.png' | relative_url }}">
+<link rel="preload" href="{{ '/assets/fonts/outfit-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{%- if site.goatcounter != "" %}
+<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+{%- endif %}

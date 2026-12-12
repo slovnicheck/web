@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    {% include head.html %}
+</head>
+<body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}>
+    <script>try{var t=localStorage.getItem('theme');if(t)document.body.classList.add(t+'-mode');}catch(e){}</script>
+    <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+    {% include header.html %}
+    <div id="obsah">
+    {{ content }}
+    </div>
+    {% include footer.html %}
+    <script>window.SITE_BASE = "{{ '/' | relative_url }}";</script>
+    {%- for s in page.scripts %}
+    <script src="{{ s | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+    {%- endfor %}
+    <script src="{{ '/assets/js/script.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+---
+layout: default
+title: Rozcestník
+description: "Doporučené weby, literatura a podcasty o mediální výchově a dezinformacích."
+---
+<main class="main-container">
+    <div class="card text-card span-4 static-card">
+        <h1>Rozcestník</h1>
+        <p>Zde přinášíme přehled našich zdrojů, doporučené literatury a dalších stránek, které se zabývají mediální výchovou a mohou vám rozšířit obzory.</p>
+    </div>
+    <section class="bento-grid section-spacer">
+        <div class="card span-4 scroll-card resources-card">
+            <h3>🔗 Užitečné weby a zdroje</h3>
+            <div class="resource-grid">
+                {%- for l in site.data.odkazy.weby %}
+                <a href="{{ l.url }}" target="_blank" rel="noopener" class="resource-link">{{ l.title }}</a>
+                {%- endfor %}
+            </div>
+        </div>
+        <div class="card span-2 scroll-card resources-card">
+            <h3>📚 Doporučená literatura</h3>
+            <div class="resource-list">
+                {%- for l in site.data.odkazy.knihy %}
+                <a href="{{ l.url }}" target="_blank" rel="noopener" class="resource-link item-book"><strong>{{ l.author }}</strong><span>{{ l.title }}</span></a>
+                {%- endfor %}
+            </div>
+        </div>
+        <div class="card span-2 scroll-card resources-card">
+            <h3>🎧 Podcasty</h3>
+            <div class="resource-list">
+                {%- for l in site.data.odkazy.podcasty %}
+                <a href="{{ l.url }}" target="_blank" rel="noopener" class="resource-link item-podcast"><strong>{{ l.author }}</strong><span>{{ l.title }}</span></a>
+                {%- endfor %}
+            </div>
+        </div>
+    </section>
+</main>

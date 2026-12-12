@@ -1,0 +1,22 @@
+---
+layout: default
+title: Interaktivní hry
+description: "Aktivity do výuky: vyzkoušejte si dezinformace a propagandu nanečisto."
+---
+<main class="main-container">
+    <div class="card text-card span-4 static-card">
+        <h1>Interaktivní hry</h1>
+        <p>Nejlepší způsob, jak pochopit dezinformace, je vyzkoušet si je „nanečisto“. Tyto aktivity jsou zaměřené na spolupráci, komunikaci a práci s textem.</p>
+    </div>
+    <div class="bento-grid section-spacer">
+        {%- assign items = site.hry | sort: "order" -%}
+        {%- for m in items %}
+        <a class="card blog-item scroll-card span-2" href="{{ m.url | relative_url }}">
+            {%- if m.image %}<img src="{{ m.image | relative_url }}" alt="" class="blog-image" loading="lazy">
+            {%- else %}<div class="blog-image blog-image-placeholder" aria-hidden="true">🎲</div>{% endif %}
+            <h3>{{ m.title }}</h3>
+            <p>{{ m.perex }}</p>
+        </a>
+        {%- endfor %}
+    </div>
+</main>

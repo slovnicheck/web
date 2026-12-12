@@ -1,0 +1,104 @@
+---
+layout: default
+title: Orientujte se ve světě médií
+scripts: [/assets/js/slovnik-data.js]
+---
+{%- assign latest = site.posts.first -%}
+<main class="main-container">
+    <section class="bento-grid">
+
+        <div class="card hero-card span-2 span-row-2 scroll-card">
+            <div class="card-content">
+                <span class="badge">Vzdělávání 2.0</span>
+                <h1>Orientujte se ve světě <span class="text-primary">médií</span></h1>
+                <p>S mediálním světem se setkáváme prakticky každý den, ať už prostřednictvím televize, sociálních sítí či obyčejného přeposílání e-mailů. Jak ale takový svět médií funguje, jak se v něm orientovat a co vše do něj spadá, už tak jasné není. Proto jsme pro Vás všechny nadšence či zvědavce vymysleli webovou stránku s názvem Dezinformační slovnícheck, která vám pomůže tyto informace objasnit.</p>
+                <div class="buttons">
+                    <a href="{{ '/slovnicek.html' | relative_url }}" class="btn btn-primary">Otevřít slovníček</a>
+                    <a href="#about-project" class="btn btn-outline">Více o projektu</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card def-card scroll-card" id="word-of-day">
+            <h3>Slovo dne</h3>
+            <div class="term" id="word-of-day-title">Dezinformace</div>
+            <p id="word-of-day-desc">Vědomě nepravdivá informace šířená záměrně za účelem poškodit adresáta nebo společnost.</p>
+            <a href="{{ '/slovnicek.html' | relative_url }}" class="link-arrow" id="word-of-day-link">Další pojmy &rarr;</a>
+        </div>
+
+        {%- if latest %}
+        <div class="card blog-card scroll-card card-image-fade" id="latest-blog-card"{% if latest.image %} style="--bg-image: url('{{ latest.image | relative_url }}');"{% endif %}>
+            <div class="card-overlay">
+                <span class="date">{{ latest.date | date: '%-d. %-m. %Y' }}</span>
+                <h3>{{ latest.title }}</h3>
+                <a href="{{ latest.url | relative_url }}" class="btn btn-small stretched-link">Číst článek</a>
+            </div>
+        </div>
+        {%- endif %}
+
+        <div class="card material-card bg-primary text-white scroll-card">
+            <div class="icon-large" aria-hidden="true">📂</div>
+            <h3>Materiály</h3>
+            <p>Materiály slouží jako podklady pro vzdělávání v oblasti médií. Jsou určeny pedagogům i všem, kteří se o danou problematiku zajímají.</p>
+            <a href="{{ '/vyukove-materialy.html' | relative_url }}" class="stretched-link" aria-label="Výukové materiály"></a>
+        </div>
+
+        <div class="flip-card scroll-card" id="flashcard" role="button" tabindex="0" aria-label="Kartička s pojmem, otočíte kliknutím">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <span style="font-size: 1.1rem; opacity: 0.9; margin-bottom: 10px;">Co znamená...</span>
+                    <h3 id="flashcard-front-word" style="font-size: 1.8rem; margin: 0;">Slovo</h3>
+                    <div class="flip-hint">👆 Klikněte pro otočení</div>
+                </div>
+                <div class="flip-card-back">
+                    <div class="flip-term-title" id="flashcard-back-title">Slovo</div>
+                    <div class="flip-term-desc" id="flashcard-back-desc">Definice...</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card text-card span-4 scroll-card" id="about-project">
+            <h2>O projektu</h2>
+            <p class="lead-text">
+                S&nbsp;mediálním světem se setkáváme prakticky každý den, ať už prostřednictvím televize, sociálních sítí či obyčejného přeposílání e-mailů.
+                Jak ale takový svět médií funguje, jak se v&nbsp;něm orientovat a&nbsp;co vše do něj spadá, už tak jasné není.
+            </p>
+            <p>
+                Proto jsme pro Vás všechny nadšence či&nbsp;zvědavce vymysleli webovou stránku s&nbsp;názvem <strong>Dezinformační slovnícheck</strong>, která&nbsp;vám pomůže tyto informace objasnit.
+            </p>
+        </div>
+
+        <div class="card text-card span-2 scroll-card">
+            <h3 class="text-primary">Mediální gramotnost &amp; výchova</h3>
+            <div class="definition-box">
+                <strong>Mediální gramotnost</strong><br>
+                Pojem představuje lidskou dovednost přístupu k&nbsp;médiím, chápání a&nbsp;kritického vyhodnocování jejich obsahu a&nbsp;případně též schopnost vytvářet vlastní sdělení.
+            </div>
+            <h4>Co je to mediální výchova?</h4>
+            <p>
+                Cílem MV&nbsp;je&nbsp;vybavit žáky znalostmi např. o&nbsp;tom, jak média vůbec vznikla, kdo je jejich vlastníkem nebo&nbsp;jak náš svět médií může ovlivnit. Dále by&nbsp;měla rozvinout dovednosti jako&nbsp;například kritické myšlení, vyhledávání a&nbsp;ověřování si informací, rozlišování co je pravda, a&nbsp;co lež a&nbsp;rozvíjení postojů žáků. Tyto informace posilují mediální gramotnost a&nbsp;učí žáky lépe se orientovat v&nbsp;dnešním digitalizovaném světě.
+            </p>
+        </div>
+
+        <div class="card text-card span-2 scroll-card">
+            <h3 class="text-primary">Průřezová témata ve výuce</h3>
+            <div class="definition-box">
+                <strong>Průřezové téma</strong><br>
+                Téma, které by mělo být vyučované v&nbsp;rámci více předmětů. V&nbsp;případě mediální gramotnosti je to&nbsp;český jazyk, dějepis a&nbsp;společenské vědy.
+            </div>
+            <h4>Jak to funguje v praxi?</h4>
+            <p>
+                Průřezová témata jsou ta, která se týkají aktuálních problémů dnešního světa. Nemají vlastní hodinovou dotaci, i přes to, že jsou významnou a nedílnou součástí základního vzdělání.
+                Jsou proto integrovány do více předmětů, což v praxi znamená, že například mediální výchova může být součástí českého jazyka, základů společenských věd či dějepisu a informačních technologií.
+            </p>
+            <p>
+                Do výuky by měly být začleněny především v rámci zmiňované integrace, vzájemné spolupráce a pomocí projektů. Díky tomuto žák/žákyně zvýší svoji efektivitu v oblasti vnímání, postojů či individuálního uplatnění.
+            </p>
+        </div>
+    </section>
+
+    <section class="section-spacer">
+        <h2 class="section-title">Náhodný výběr ze slovníčku</h2>
+        <div class="mini-grid" id="random-terms-grid"></div>
+    </section>
+</main>

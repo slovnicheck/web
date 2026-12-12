@@ -1,0 +1,31 @@
+---
+layout: default
+---
+{%- if page.collection == "hry" -%}{%- assign back_url = '/hry.html' -%}{%- assign back_label = 'hrám' -%}
+{%- else -%}{%- assign back_url = '/vyukove-materialy.html' -%}{%- assign back_label = 'materiálům' -%}{%- endif -%}
+<main class="main-container article-container">
+    <a href="{{ back_url | relative_url }}" class="back-link">← Zpět k {{ back_label }}</a>
+    <article class="card article-card static-card">
+        <header class="article-header">
+            <span class="badge">{{ page.kind }}</span>
+            <h1>{{ page.title }}</h1>
+        </header>
+        {%- if page.perex %}
+        <p class="material-desc">{{ page.perex }}</p>
+        {%- endif %}
+        {%- if page.image %}
+        <a class="infographic" href="{{ page.image | relative_url }}" target="_blank" rel="noopener" title="Otevřít v plné velikosti">
+            <img src="{{ page.image | relative_url }}" alt="Infografika: {{ page.title | escape }}" loading="lazy">
+        </a>
+        {%- endif %}
+        <div class="article-body">
+            {{ content }}
+        </div>
+        <footer class="article-share">
+            <button type="button" class="btn btn-outline share-btn" data-title="{{ page.title | escape }}">🔗 Sdílet</button>
+            {%- if page.image %}
+            <a class="btn btn-outline" href="{{ page.image | relative_url }}" download>⬇️ Stáhnout infografiku</a>
+            {%- endif %}
+        </footer>
+    </article>
+</main>
