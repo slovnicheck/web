@@ -1,0 +1,159 @@
+# Nastavení administrace Pages CMS (https://app.pagescms.org)
+# Určuje, co se dá v administraci upravovat. Na vzhled webu nemá vliv.
+
+media:
+  input: assets/img/uploads
+  output: /assets/img/uploads
+
+content:
+  - name: posts
+    label: Blog
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, author]
+      default: { sort: date, order: desc }
+    fields:
+      - name: title
+        label: Název článku
+        type: string
+        required: true
+      - name: date
+        label: Datum
+        type: date
+        required: true
+      - name: author
+        label: Autor/ka
+        type: string
+        default: Redakce
+      - name: perex
+        label: Perex
+        description: Krátký úvod – zobrazí se v přehledu článků, tučně nad textem a jako popis při sdílení.
+        type: text
+        required: true
+      - name: image
+        label: Úvodní obrázek
+        description: Nepovinné. Bez obrázku se zobrazí ikonka.
+        type: image
+      - name: body
+        label: Text článku
+        type: rich-text
+        options:
+          format: html
+
+  - name: slovnik
+    label: Slovníček
+    type: file
+    path: _data/slovnik.yml
+    fields:
+      - name: terms
+        label: Obecné pojmy
+        type: object
+        list: { collapsible: true }
+        fields:
+          - { name: title, label: Pojem, type: string, required: true }
+          - { name: desc, label: Vysvětlení, type: text, required: true }
+      - name: fallacies
+        label: Argumentační fauly
+        type: object
+        list: { collapsible: true }
+        fields:
+          - { name: title, label: Faul, type: string, required: true }
+          - { name: desc, label: Vysvětlení, type: text, required: true }
+
+  - name: materialy
+    label: Výukové materiály
+    type: collection
+    path: _materialy
+    filename: "{primary}.md"
+    view:
+      fields: [title, order]
+      default: { sort: order, order: asc }
+    fields:
+      - { name: title, label: Název, type: string, required: true }
+      - { name: perex, label: Krátký popis, type: text, required: true }
+      - { name: image, label: Infografika, type: image }
+      - { name: order, label: Pořadí na stránce, type: number, description: "Menší číslo = výš." }
+      - name: body
+        label: Obsah
+        type: rich-text
+        options:
+          format: html
+
+  - name: hry
+    label: Hry
+    type: collection
+    path: _hry
+    filename: "{primary}.md"
+    view:
+      fields: [title, order]
+      default: { sort: order, order: asc }
+    fields:
+      - { name: title, label: Název, type: string, required: true }
+      - { name: perex, label: Krátký popis, type: text, required: true }
+      - { name: image, label: Obrázek, type: image }
+      - { name: order, label: Pořadí na stránce, type: number }
+      - name: body
+        label: Popis hry
+        type: rich-text
+        options:
+          format: html
+
+  - name: tym
+    label: Tým (O nás)
+    type: file
+    path: _data/tym.yml
+    list: true
+    fields:
+      - { name: name, label: Jméno, type: string, required: true }
+      - { name: role, label: Role, type: string }
+      - { name: photo, label: Fotka, type: image }
+      - { name: photo_position, label: Výřez fotky, type: string, description: "Např. `center 20%` – druhé číslo posouvá výřez nahoru/dolů." }
+      - { name: bio, label: Medailonek, type: text }
+
+  - name: odkazy
+    label: Rozcestník
+    type: file
+    path: _data/odkazy.yml
+    fields:
+      - name: weby
+        label: Užitečné weby
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Název, type: string }
+          - { name: url, label: Odkaz, type: string }
+      - name: knihy
+        label: Doporučená literatura
+        type: object
+        list: true
+        fields:
+          - { name: author, label: Autor, type: string }
+          - { name: title, label: Název knihy, type: string }
+          - { name: url, label: Odkaz, type: string }
+      - name: podcasty
+        label: Podcasty
+        type: object
+        list: true
+        fields:
+          - { name: author, label: Podcast, type: string }
+          - { name: title, label: Epizoda, type: string }
+          - { name: url, label: Odkaz, type: string }
+
+  - name: nastaveni
+    label: Nastavení webu
+    type: file
+    path: _config.yml
+    fields:
+      - { name: title, label: Název webu, type: string }
+      - { name: description, label: Popis webu (pro Google), type: text }
+      - { name: url, label: Adresa webu, type: string, description: "Po přechodu na novou doménu změňte na `https://slovnicheck.cz`." }
+      - { name: email, label: Kontaktní e-mail, type: string }
+      - { name: instagram, label: Instagram (bez @), type: string }
+      - { name: formspree_id, label: Formspree ID, type: string, description: "Kód z formspree.io pro kontaktní formulář." }
+      - { name: goatcounter, label: GoatCounter, type: string, description: "Název webu na goatcounter.com pro statistiky návštěvnosti." }
+
+settings:
+  content:
+    merge: true
