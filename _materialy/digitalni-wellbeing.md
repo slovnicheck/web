@@ -1,6 +1,7 @@
 ---
 title: Digitální wellbeing
 perex: Ideální rovnovážný stav, kdy digitální technologie používáme tak, abychom byli spokojeni a cítili se dobře.
+icon: 🧘
 order: 2
 image: /assets/img/materialy/digitalni-wellbeing.png
 ---

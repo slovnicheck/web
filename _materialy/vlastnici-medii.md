@@ -1,6 +1,7 @@
 ---
 title: Vlastníci médií
 perex: Kdo ovládá média, ovládá informace. Je důležité vědět, komu médium patří.
+icon: 💼
 order: 15
 image: /assets/img/materialy/vlastnici-medii.png
 ---

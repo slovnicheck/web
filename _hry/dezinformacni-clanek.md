@@ -1,6 +1,7 @@
 ---
 title: Tvorba vlastního dezinformačního článku
 perex: Nejlepší obranou je útok. Žáci si zkusí sami vytvořit fake news, aby pochopili mechanismy, které manipulátoři používají.
+icon: ✍️
 order: 2
 ---
 <h3>Před hrou je nezbytná znalost dezinformačních webů, čerpejte z našeho článku či výukových materiálů</h3>

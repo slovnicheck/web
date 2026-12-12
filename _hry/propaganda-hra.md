@@ -1,6 +1,7 @@
 ---
 title: 'Propaganda: Tvorba plakátu'
 perex: Kreativní hra, kde žáci v týmech vytvářejí vlastní propagandistické materiály na vylosované téma (černá, bílá nebo šedá propaganda).
+icon: 🎨
 order: 1
 image: /assets/img/hry/propaganda-hra.png
 ---

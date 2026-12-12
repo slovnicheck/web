@@ -1,6 +1,7 @@
 ---
 title: Masmédia
 perex: Hromadné sdělovací prostředky schopné zasáhnout velké a různorodé publikum.
+icon: 📺
 order: 7
 image: /assets/img/materialy/masmedium.png
 ---

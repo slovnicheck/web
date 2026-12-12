@@ -1,6 +1,7 @@
 ---
 title: Forma vlády a státu
 perex: Rozdělení států podle toho, kdo vládne (monarchie vs. republika) a jak je území organizováno.
+icon: 🏛️
 order: 4
 image: /assets/img/materialy/forma-vlady.png
 ---

@@ -1,6 +1,7 @@
 ---
 title: Novinářská etika
 perex: Soubor norem a pravidel, kterými by se měli novináři řídit. Pravda, ověřování, nezávislost.
+icon: ⚖️
 order: 12
 image: /assets/img/materialy/novinarska-etika.png
 ---

@@ -1,6 +1,7 @@
 ---
 title: Dunning-Krugerův efekt
 perex: Kognitivní zkreslení, při kterém lidé s nízkou kompetencí přeceňují své schopnosti a experti se naopak podceňují.
+icon: 🧠
 order: 3
 ---
 <h3>Souhrnná charakteristika</h3>

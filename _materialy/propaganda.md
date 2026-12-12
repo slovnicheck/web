@@ -1,6 +1,7 @@
 ---
 title: Propaganda
 perex: Systematické šíření myšlenek s cílem ovlivnit dav, často pomocí emocí a manipulace.
+icon: 📢
 order: 13
 image: /assets/img/materialy/propaganda.png
 ---

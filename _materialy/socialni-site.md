@@ -1,6 +1,7 @@
 ---
 title: Sociální sítě
 perex: Online služby pro sdílení obsahu a komunikaci. Facebook, Instagram, TikTok, YouTube.
+icon: 📱
 order: 14
 image: /assets/img/materialy/socialni-site.png
 ---

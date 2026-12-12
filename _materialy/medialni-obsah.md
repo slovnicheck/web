@@ -1,6 +1,7 @@
 ---
 title: Mediální obsah
 perex: Veškerá sdělení, materiály a zprávy distribuované prostřednictvím médií.
+icon: 📰
 order: 10
 image: /assets/img/materialy/medialni-obsah.png
 ---

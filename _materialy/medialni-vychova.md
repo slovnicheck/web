@@ -1,6 +1,7 @@
 ---
 title: Mediální výchova
 perex: Proces osvojování mediální gramotnosti ve školním systému. Průřezové téma RVP.
+icon: 🎓
 order: 11
 image: /assets/img/materialy/medialni-vychova.png
 ---

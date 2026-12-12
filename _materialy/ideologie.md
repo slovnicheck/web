@@ -1,6 +1,7 @@
 ---
 title: Ideologie
 perex: Soubor názorů, přesvědčení a hodnot, které formují pohled na svět a politiku.
+icon: 💭
 order: 5
 image: /assets/img/materialy/ideologie.png
 ---

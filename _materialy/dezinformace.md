@@ -1,6 +1,7 @@
 ---
 title: Dezinformace
 perex: Záměrné a systematické šíření nepravdivých informací s účelem ovlivnit rozhodování nebo názory adresátů.
+icon: 🕵️
 order: 1
 ---
 <h3>Souhrnná charakteristika</h3>

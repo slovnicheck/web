@@ -1,6 +1,7 @@
 ---
 title: Manipulace
 perex: Snaha působit na myšlení a chování druhých ve svůj prospěch, často skrytě a neférově.
+icon: 🎭
 order: 6
 image: /assets/img/materialy/manipulace.png
 ---

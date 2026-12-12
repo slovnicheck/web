@@ -1,6 +1,7 @@
 ---
 title: Mediální instituce
 perex: Organizace zabývající se produkcí a distribucí mediálního obsahu.
+icon: 🏢
 order: 9
 image: /assets/img/materialy/medialni-instituce.png
 ---

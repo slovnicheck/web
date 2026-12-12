@@ -1,6 +1,7 @@
 ---
 title: Mediální gramotnost
 perex: Schopnost vyhledávat, analyzovat, kriticky hodnotit a vytvářet mediální sdělení.
+icon: 📚
 order: 8
 image: /assets/img/materialy/medialni-gramotnost.png
 ---
